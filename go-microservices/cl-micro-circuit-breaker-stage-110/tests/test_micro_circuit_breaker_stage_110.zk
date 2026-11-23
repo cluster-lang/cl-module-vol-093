@@ -1,0 +1,10 @@
+// cl-micro-circuit-breaker-stage-110: Test Suite
+import "../mcb_110.zk"
+
+fn test_run():
+    res := breaker_should_trip_110(5, 5)
+    if not res: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-circuit-breaker-stage-110!")

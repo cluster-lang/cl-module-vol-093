@@ -1,0 +1,10 @@
+// cl-micro-circuit-breaker-stage-938: Test Suite
+import "../mcb_938.zk"
+
+fn test_run():
+    res := breaker_should_trip_938(5, 5)
+    if not res: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-circuit-breaker-stage-938!")

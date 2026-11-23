@@ -1,0 +1,10 @@
+// cl-micro-circuit-breaker-stage-833: Test Suite
+import "../mcb_833.zk"
+
+fn test_run():
+    res := breaker_should_trip_833(5, 5)
+    if not res: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-micro-circuit-breaker-stage-833!")
